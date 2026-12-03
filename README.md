@@ -1,5 +1,7 @@
 # ESCUDO MADRID
 
+**Primer premio de DATAMAD 2026**, el hackathon de datos abiertos de la Comunidad de Madrid.
+
 Plataforma abierta de **planificación preventiva de incendios forestales** para municipios y urbanizaciones de la Comunidad de Madrid (DATAMAD 2026).
 
 > «Del mapa al plan; del plan a la ejecución comprobable.»
